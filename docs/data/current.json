@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-12-01",
   "total": 1272,
   "stocks": [
     {
@@ -257,11 +257,11 @@
     {
       "number": "29",
       "code": "68",
-      "name": "MANYCORE TECH",
+      "name": "群核科技",
       "currency": "HKD",
       "type": "股本證券",
       "exempt": "",
-      "remarks": ""
+      "remarks": "更改證券簡稱"
     },
     {
       "number": "30",
@@ -3051,7 +3051,7 @@
       "currency": "HKD",
       "type": "股本證券",
       "exempt": "",
-      "remarks": "更改證券簡稱"
+      "remarks": ""
     },
     {
       "number": "340",
@@ -11451,5 +11451,5 @@
       "remarks": ""
     }
   ],
-  "fetched_at": "2026-11-30T03:50:41.937042"
+  "fetched_at": "2026-11-30T09:34:23.735516"
 }
