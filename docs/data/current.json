@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "total": 1272,
   "stocks": [
     {
@@ -261,7 +261,7 @@
       "currency": "HKD",
       "type": "股本證券",
       "exempt": "",
-      "remarks": "更改證券簡稱"
+      "remarks": ""
     },
     {
       "number": "30",
@@ -7439,11 +7439,11 @@
     {
       "number": "827",
       "code": "3489",
-      "name": "易方達ＡＩ",
+      "name": "易方達港美ＡＩ",
       "currency": "HKD",
       "type": "基金",
       "exempt": "是",
-      "remarks": ""
+      "remarks": "更改證券簡稱"
     },
     {
       "number": "828",
@@ -11451,5 +11451,5 @@
       "remarks": ""
     }
   ],
-  "fetched_at": "2026-12-01T03:35:12.484712"
+  "fetched_at": "2026-12-01T11:20:27.105027"
 }
