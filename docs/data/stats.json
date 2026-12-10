@@ -1,8 +1,9 @@
 {
-  "last_update": "2026-12-09",
-  "current_total": 1272,
-  "total_changes": 60,
+  "last_update": "2026-12-11",
+  "current_total": 1278,
+  "total_changes": 61,
   "update_frequency": {
+    "2026-12": 1,
     "2026-11": 5,
     "2026-10": 4,
     "2026-09": 11,
@@ -16,11 +17,17 @@
     "2026-01": 5
   },
   "currency_distribution": {
-    "HKD": 1068,
-    "USD": 110,
-    "CNY": 94
+    "HKD": 1070,
+    "USD": 112,
+    "CNY": 96
   },
   "recent_changes": [
+    {
+      "date": "2026-12-11",
+      "added_count": 6,
+      "removed_count": 0,
+      "net_change": 6
+    },
     {
       "date": "2026-11-23",
       "added_count": 3,
@@ -74,12 +81,6 @@
       "added_count": 0,
       "removed_count": 4,
       "net_change": -4
-    },
-    {
-      "date": "2026-09-30",
-      "added_count": 19,
-      "removed_count": 3,
-      "net_change": 16
     }
   ]
 }

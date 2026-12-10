@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-11",
+    "timestamp": "2026-12-10T10:57:08.191563",
+    "old_total": 1272,
+    "new_total": 1278,
+    "net_change": 6,
+    "added": [
+      {
+        "number": "979",
+        "code": "7248",
+        "name": "ＦＬ二ＧＸ韓國",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": "加入"
+      },
+      {
+        "number": "996",
+        "code": "7548",
+        "name": "ＦＩ二ＧＸ韓",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": "加入"
+      },
+      {
+        "number": "1274",
+        "code": "87248",
+        "name": "ＦＬ二ＧＸ韓國Ｒ",
+        "currency": "CNY",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": "加入"
+      },
+      {
+        "number": "1275",
+        "code": "87548",
+        "name": "ＦＩ二ＧＸ韓－Ｒ",
+        "currency": "CNY",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": "加入"
+      },
+      {
+        "number": "1061",
+        "code": "9248",
+        "name": "ＦＬ二ＧＸ韓國Ｕ",
+        "currency": "USD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": "加入"
+      },
+      {
+        "number": "1088",
+        "code": "9548",
+        "name": "ＦＩ二ＧＸ韓－Ｕ",
+        "currency": "USD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": "加入"
+      }
+    ],
+    "removed": []
+  },
+  {
     "date": "2026-11-23",
     "timestamp": "2026-11-20T17:41:03.522628",
     "old_total": 1269,
