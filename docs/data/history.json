@@ -1,5 +1,790 @@
 [
   {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-11T11:51:33.470098",
+    "old_total": 1278,
+    "new_total": 1292,
+    "net_change": 14,
+    "added": [
+      {
+        "number": "240",
+        "code": "1081",
+        "name": "大金重工",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "41",
+        "code": "117",
+        "name": "宇陽控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "262",
+        "code": "1184",
+        "name": "S.A.S. DRAGON",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "264",
+        "code": "1191",
+        "name": "海光芯正",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "275",
+        "code": "1236",
+        "name": "樂動機器人",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "279",
+        "code": "1280",
+        "name": "奇點國峰",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "283",
+        "code": "1300",
+        "name": "俊知集團",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "302",
+        "code": "1377",
+        "name": "鼎泰高科",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "306",
+        "code": "1392",
+        "name": "海清智元",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "330",
+        "code": "1609",
+        "name": "天星醫療",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "333",
+        "code": "1626",
+        "name": "嘉耀控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "336",
+        "code": "1656",
+        "name": "億仕登控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "61",
+        "code": "199",
+        "name": "德祥新雲算力",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "448",
+        "code": "2249",
+        "name": "晶合集成",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "469",
+        "code": "2339",
+        "name": "京西國際",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "487",
+        "code": "2427",
+        "name": "GUANZE MEDICAL",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "490",
+        "code": "2436",
+        "name": "凌雄科技",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "491",
+        "code": "2442",
+        "name": "怡俊集團控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "510",
+        "code": "2546",
+        "name": "智匯礦業",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "512",
+        "code": "2553",
+        "name": "首鋼朗澤",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "550",
+        "code": "2657",
+        "name": "林清軒",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "554",
+        "code": "2668",
+        "name": "百德國際",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "564",
+        "code": "2697",
+        "name": "真健康醫療－Ｂ",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "745",
+        "code": "3277",
+        "name": "長光辰芯",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "765",
+        "code": "3369",
+        "name": "秦港股份",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "767",
+        "code": "3388",
+        "name": "創想三維",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "865",
+        "code": "3661",
+        "name": "聖邦股份",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "896",
+        "code": "3952",
+        "name": "來福諧波",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "124",
+        "code": "527",
+        "name": "瑞風綠能智算",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "131",
+        "code": "568",
+        "name": "山東墨龍",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "136",
+        "code": "585",
+        "name": "意力國際",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "140",
+        "code": "600",
+        "name": "愛芯元智",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "915",
+        "code": "6051",
+        "name": "有贊",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "925",
+        "code": "6106",
+        "name": "仙工智能",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "142",
+        "code": "613",
+        "name": "梧桐國際",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "928",
+        "code": "6132",
+        "name": "華健未來－Ｂ",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "947",
+        "code": "6657",
+        "name": "百望股份",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "950",
+        "code": "6675",
+        "name": "SENASIC",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "153",
+        "code": "668",
+        "name": "安克創新",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "959",
+        "code": "6715",
+        "name": "鱘龍科技",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "157",
+        "code": "686",
+        "name": "北京能源國際",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "972",
+        "code": "6871",
+        "name": "翼菲科技",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "979",
+        "code": "6951",
+        "name": "三環集團",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "1015",
+        "code": "7688",
+        "name": "拓璞數控",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "1024",
+        "code": "8087",
+        "name": "中國三三集團",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "202",
+        "code": "900",
+        "name": "AEON CREDIT",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "1106",
+        "code": "9630",
+        "name": "芯碁微裝",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "1109",
+        "code": "9637",
+        "name": "禮邦醫藥－Ｂ",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "1148",
+        "code": "9879",
+        "name": "米高集團",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      },
+      {
+        "number": "1171",
+        "code": "9976",
+        "name": "江波龍",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": "加入"
+      }
+    ],
+    "removed": [
+      {
+        "number": "271",
+        "code": "1234",
+        "name": "中國利郎",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "304",
+        "code": "1432",
+        "name": "中國聖牧－ＰＦ",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "306",
+        "code": "1448",
+        "name": "福壽園",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "53",
+        "code": "167",
+        "name": "IDT INT'L",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "337",
+        "code": "1709",
+        "name": "德林控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "345",
+        "code": "1773",
+        "name": "天立國際控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "353",
+        "code": "1799",
+        "name": "新特能源",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "364",
+        "code": "1857",
+        "name": "中國光大水務",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "392",
+        "code": "1959",
+        "name": "中聚投資",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "426",
+        "code": "2160",
+        "name": "微創心通－Ｂ",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "446",
+        "code": "2255",
+        "name": "海昌海洋公園",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "487",
+        "code": "2465",
+        "name": "龍蟠科技",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "507",
+        "code": "2561",
+        "name": "維昇藥業－Ｂ",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "509",
+        "code": "2570",
+        "name": "重塑能源",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "543",
+        "code": "2650",
+        "name": "摯達科技",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "544",
+        "code": "2652",
+        "name": "長風藥業",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "546",
+        "code": "2656",
+        "name": "健康１６０",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "555",
+        "code": "2685",
+        "name": "量化派",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "566",
+        "code": "2726",
+        "name": "瀚天天成",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "616",
+        "code": "2865",
+        "name": "鈞達股份",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "874",
+        "code": "3866",
+        "name": "青島銀行",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "893",
+        "code": "3978",
+        "name": "卓越教育集團",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "897",
+        "code": "3990",
+        "name": "美的置業",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "113",
+        "code": "451",
+        "name": "時代數字",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "135",
+        "code": "581",
+        "name": "中國東方集團",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "162",
+        "code": "732",
+        "name": "信利國際",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "1011",
+        "code": "8148",
+        "name": "悟喜生活",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "190",
+        "code": "861",
+        "name": "神州控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "36",
+        "code": "88",
+        "name": "TAI CHEUNG HOLD",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "203",
+        "code": "917",
+        "name": "趣致集團",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "205",
+        "code": "931",
+        "name": "中國港能",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "1098",
+        "code": "9669",
+        "name": "北森控股",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "1099",
+        "code": "9676",
+        "name": "十月稻田",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "1138",
+        "code": "9889",
+        "name": "東莞農商銀行",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "1148",
+        "code": "9923",
+        "name": "移卡",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      },
+      {
+        "number": "221",
+        "code": "999",
+        "name": "小菜園",
+        "currency": "HKD",
+        "type": "股本證券",
+        "exempt": "",
+        "remarks": ""
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "timestamp": "2026-12-10T10:57:08.191563",
     "old_total": 1272,
