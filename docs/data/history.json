@@ -1,6 +1,34 @@
 [
   {
     "date": "2026-12-18",
+    "timestamp": "2026-12-16T10:00:26.573431",
+    "old_total": 1292,
+    "new_total": 1294,
+    "net_change": 2,
+    "added": [
+      {
+        "number": "989",
+        "code": "7225",
+        "name": "ＸＬ二易方達港科",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      },
+      {
+        "number": "1010",
+        "code": "7525",
+        "name": "ＸＩ二易方達港科",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      }
+    ],
+    "removed": []
+  },
+  {
+    "date": "2026-12-18",
     "timestamp": "2026-12-11T11:51:33.470098",
     "old_total": 1278,
     "new_total": 1292,
