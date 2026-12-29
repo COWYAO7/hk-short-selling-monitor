@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-30",
+    "timestamp": "2026-12-29T17:04:12.188743",
+    "old_total": 1294,
+    "new_total": 1288,
+    "net_change": -6,
+    "added": [],
+    "removed": [
+      {
+        "number": "618",
+        "code": "2848",
+        "name": "ＴＲ韓國",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      },
+      {
+        "number": "633",
+        "code": "3007",
+        "name": "ＴＲＭＳＣＩ中國",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      },
+      {
+        "number": "639",
+        "code": "3015",
+        "name": "ＸＴＲＮ５０印度",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      },
+      {
+        "number": "640",
+        "code": "3020",
+        "name": "ＸＴＲ美國",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      },
+      {
+        "number": "648",
+        "code": "3036",
+        "name": "ＴＲ台灣",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      },
+      {
+        "number": "675",
+        "code": "3087",
+        "name": "ＸＴＲ越南",
+        "currency": "HKD",
+        "type": "基金",
+        "exempt": "是",
+        "remarks": ""
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "timestamp": "2026-12-16T10:00:26.573431",
     "old_total": 1292,
